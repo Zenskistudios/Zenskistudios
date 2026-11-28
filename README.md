@@ -146,15 +146,15 @@
 
 <!-- QUOTE:START -->
 <p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote=Computer%20languages%20of%20the%20future%20will%20be%20more%20concerned%20with%20goals%20and%20less%20with%20procedures%20specified%20by%20the%20programmer.&author=Marvin%20Minsky" alt="Dev quote" />
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote=A%20clever%20person%20solves%20a%20problem.%20A%20wise%20person%20avoids%20it.&author=Albert%20Einstein" alt="Dev quote" />
 </p>
 
 <details>
 <summary>📋 Copy quote</summary>
 
 ```text
-"Computer languages of the future will be more concerned with goals and less with procedures specified by the programmer."
-- Marvin Minsky
+"A clever person solves a problem. A wise person avoids it."
+- Albert Einstein
 ```
 
 </details>
