@@ -146,15 +146,15 @@
 
 <!-- QUOTE:START -->
 <p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote=False%20scheduling%20to%20match%20the%20patron%27s%20desired%20date%20is%20much%20more%20common%20in%20our%20discipline%20than%20elsewhere%20in%20engineering.&author=Fred%20Brooks" alt="Dev quote" />
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote=Debugging%20time%20increases%20as%20a%20square%20of%20the%20program%E2%80%99s%20size.&author=Chris%20Wenham" alt="Dev quote" />
 </p>
 
 <details>
 <summary>📋 Copy quote</summary>
 
 ```text
-"False scheduling to match the patron's desired date is much more common in our discipline than elsewhere in engineering."
-- Fred Brooks
+"Debugging time increases as a square of the program’s size."
+- Chris Wenham
 ```
 
 </details>
