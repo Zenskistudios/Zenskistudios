@@ -146,15 +146,15 @@
 
 <!-- QUOTE:START -->
 <p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote=The%20computer%20is%20not%20just%20an%20advanced%20calculator%20or%20camera%20or%20paintbrush%3B%20rather%2C%20it%20is%20a%20device%20that%20accelerates%20and%20extends%20our%20processes%20of%20thought.&author=Danny%20Hillis" alt="Dev quote" />
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote=False%20scheduling%20to%20match%20the%20patron%27s%20desired%20date%20is%20much%20more%20common%20in%20our%20discipline%20than%20elsewhere%20in%20engineering.&author=Fred%20Brooks" alt="Dev quote" />
 </p>
 
 <details>
 <summary>📋 Copy quote</summary>
 
 ```text
-"The computer is not just an advanced calculator or camera or paintbrush; rather, it is a device that accelerates and extends our processes of thought."
-- Danny Hillis
+"False scheduling to match the patron's desired date is much more common in our discipline than elsewhere in engineering."
+- Fred Brooks
 ```
 
 </details>
