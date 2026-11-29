@@ -146,15 +146,15 @@
 
 <!-- QUOTE:START -->
 <p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote=Debugging%20time%20increases%20as%20a%20square%20of%20the%20program%E2%80%99s%20size.&author=Chris%20Wenham" alt="Dev quote" />
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote=All%20repairs%20tend%20to%20destroy%20structure%2C%20to%20increase%20the%20entropy%20and%20disorder%20of%20a%20system.&author=Fred%20Brooks" alt="Dev quote" />
 </p>
 
 <details>
 <summary>📋 Copy quote</summary>
 
 ```text
-"Debugging time increases as a square of the program’s size."
-- Chris Wenham
+"All repairs tend to destroy structure, to increase the entropy and disorder of a system."
+- Fred Brooks
 ```
 
 </details>
