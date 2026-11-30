@@ -146,15 +146,15 @@
 
 <!-- QUOTE:START -->
 <p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote=All%20repairs%20tend%20to%20destroy%20structure%2C%20to%20increase%20the%20entropy%20and%20disorder%20of%20a%20system.&author=Fred%20Brooks" alt="Dev quote" />
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote=Good%20judgement%20comes%20from%20experience.%20Experience%20comes%20from%20bad%20judgement.&author=Jim%20Horning" alt="Dev quote" />
 </p>
 
 <details>
 <summary>📋 Copy quote</summary>
 
 ```text
-"All repairs tend to destroy structure, to increase the entropy and disorder of a system."
-- Fred Brooks
+"Good judgement comes from experience. Experience comes from bad judgement."
+- Jim Horning
 ```
 
 </details>
