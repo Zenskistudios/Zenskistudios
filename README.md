@@ -146,15 +146,15 @@
 
 <!-- QUOTE:START -->
 <p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote=Good%20judgement%20comes%20from%20experience.%20Experience%20comes%20from%20bad%20judgement.&author=Jim%20Horning" alt="Dev quote" />
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote=The%20only%20sin%20is%20to%20make%20a%20choice%20without%20knowing%20you%20are%20making%20one.&author=Jonathan%20Shewchuk" alt="Dev quote" />
 </p>
 
 <details>
 <summary>📋 Copy quote</summary>
 
 ```text
-"Good judgement comes from experience. Experience comes from bad judgement."
-- Jim Horning
+"The only sin is to make a choice without knowing you are making one."
+- Jonathan Shewchuk
 ```
 
 </details>
