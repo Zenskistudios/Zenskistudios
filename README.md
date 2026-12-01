@@ -146,15 +146,15 @@
 
 <!-- QUOTE:START -->
 <p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote=The%20only%20sin%20is%20to%20make%20a%20choice%20without%20knowing%20you%20are%20making%20one.&author=Jonathan%20Shewchuk" alt="Dev quote" />
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote=If%20Microsoft%20ever%20does%20applications%20for%20Linux%20it%20means%20I%27ve%20won.&author=Linus%20Torvalds" alt="Dev quote" />
 </p>
 
 <details>
 <summary>📋 Copy quote</summary>
 
 ```text
-"The only sin is to make a choice without knowing you are making one."
-- Jonathan Shewchuk
+"If Microsoft ever does applications for Linux it means I've won."
+- Linus Torvalds
 ```
 
 </details>
