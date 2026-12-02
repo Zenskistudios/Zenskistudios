@@ -146,15 +146,15 @@
 
 <!-- QUOTE:START -->
 <p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote=If%20Microsoft%20ever%20does%20applications%20for%20Linux%20it%20means%20I%27ve%20won.&author=Linus%20Torvalds" alt="Dev quote" />
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote=Your%20most%20unhappy%20customers%20are%20your%20greatest%20source%20of%20learning.&author=Bill%20Gates" alt="Dev quote" />
 </p>
 
 <details>
 <summary>📋 Copy quote</summary>
 
 ```text
-"If Microsoft ever does applications for Linux it means I've won."
-- Linus Torvalds
+"Your most unhappy customers are your greatest source of learning."
+- Bill Gates
 ```
 
 </details>
