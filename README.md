@@ -146,15 +146,15 @@
 
 <!-- QUOTE:START -->
 <p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote=A%20year%20spent%20in%20artificial%20intelligence%20is%20enough%20to%20make%20one%20believe%20in%20God.&author=Alan%20Perlis" alt="Dev quote" />
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote=A%20computer%20shall%20not%20waste%20your%20time%20or%20require%20you%20to%20do%20more%20work%20than%20is%20strictly%20necessary.&author=Jef%20Raskin" alt="Dev quote" />
 </p>
 
 <details>
 <summary>📋 Copy quote</summary>
 
 ```text
-"A year spent in artificial intelligence is enough to make one believe in God."
-- Alan Perlis
+"A computer shall not waste your time or require you to do more work than is strictly necessary."
+- Jef Raskin
 ```
 
 </details>
