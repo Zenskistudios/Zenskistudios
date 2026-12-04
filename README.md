@@ -146,15 +146,15 @@
 
 <!-- QUOTE:START -->
 <p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote=JavaScript%20is%20the%20only%20language%20that%20I%27m%20aware%20of%20that%20people%20feel%20they%20don%27t%20need%20to%20learn%20before%20they%20start%20using%20it.&author=Douglas%20Crockford" alt="Dev quote" />
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote=A%20year%20spent%20in%20artificial%20intelligence%20is%20enough%20to%20make%20one%20believe%20in%20God.&author=Alan%20Perlis" alt="Dev quote" />
 </p>
 
 <details>
 <summary>📋 Copy quote</summary>
 
 ```text
-"JavaScript is the only language that I'm aware of that people feel they don't need to learn before they start using it."
-- Douglas Crockford
+"A year spent in artificial intelligence is enough to make one believe in God."
+- Alan Perlis
 ```
 
 </details>
