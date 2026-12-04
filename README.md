@@ -146,15 +146,15 @@
 
 <!-- QUOTE:START -->
 <p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote=A%20computer%20shall%20not%20waste%20your%20time%20or%20require%20you%20to%20do%20more%20work%20than%20is%20strictly%20necessary.&author=Jef%20Raskin" alt="Dev quote" />
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote=A%20user%20interface%20should%20be%20so%20simple%20that%20a%20beginner%20in%20an%20emergency%20can%20understand%20it%20within%2010%20seconds.&author=Ted%20Nelson" alt="Dev quote" />
 </p>
 
 <details>
 <summary>📋 Copy quote</summary>
 
 ```text
-"A computer shall not waste your time or require you to do more work than is strictly necessary."
-- Jef Raskin
+"A user interface should be so simple that a beginner in an emergency can understand it within 10 seconds."
+- Ted Nelson
 ```
 
 </details>
