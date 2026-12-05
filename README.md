@@ -146,15 +146,15 @@
 
 <!-- QUOTE:START -->
 <p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote=The%20cheapest%2C%20fastest%2C%20and%20most%20reliable%20components%20are%20those%20that%20aren%E2%80%99t%20there.&author=Gordon%20Bell" alt="Dev quote" />
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote=In%20handling%20resources%2C%20strive%20to%20avoid%20disaster%20rather%20than%20to%20attain%20an%20optimum.&author=Butler%20Lampson" alt="Dev quote" />
 </p>
 
 <details>
 <summary>📋 Copy quote</summary>
 
 ```text
-"The cheapest, fastest, and most reliable components are those that aren’t there."
-- Gordon Bell
+"In handling resources, strive to avoid disaster rather than to attain an optimum."
+- Butler Lampson
 ```
 
 </details>
