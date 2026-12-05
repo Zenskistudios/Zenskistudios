@@ -146,15 +146,15 @@
 
 <!-- QUOTE:START -->
 <p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote=In%20handling%20resources%2C%20strive%20to%20avoid%20disaster%20rather%20than%20to%20attain%20an%20optimum.&author=Butler%20Lampson" alt="Dev quote" />
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote=Very%20good%20professional%20programmers%20are%20ten%20times%20as%20productive%20as%20poor%20ones%2C%20at%20same%20training%20and%20two-year%20experience%20level.&author=Fred%20Brooks" alt="Dev quote" />
 </p>
 
 <details>
 <summary>📋 Copy quote</summary>
 
 ```text
-"In handling resources, strive to avoid disaster rather than to attain an optimum."
-- Butler Lampson
+"Very good professional programmers are ten times as productive as poor ones, at same training and two-year experience level."
+- Fred Brooks
 ```
 
 </details>
