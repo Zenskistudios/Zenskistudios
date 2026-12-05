@@ -146,15 +146,15 @@
 
 <!-- QUOTE:START -->
 <p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote=A%20user%20interface%20should%20be%20so%20simple%20that%20a%20beginner%20in%20an%20emergency%20can%20understand%20it%20within%2010%20seconds.&author=Ted%20Nelson" alt="Dev quote" />
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote=The%20cheapest%2C%20fastest%2C%20and%20most%20reliable%20components%20are%20those%20that%20aren%E2%80%99t%20there.&author=Gordon%20Bell" alt="Dev quote" />
 </p>
 
 <details>
 <summary>📋 Copy quote</summary>
 
 ```text
-"A user interface should be so simple that a beginner in an emergency can understand it within 10 seconds."
-- Ted Nelson
+"The cheapest, fastest, and most reliable components are those that aren’t there."
+- Gordon Bell
 ```
 
 </details>
