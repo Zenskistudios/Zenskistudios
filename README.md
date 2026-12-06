@@ -146,15 +146,15 @@
 
 <!-- QUOTE:START -->
 <p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote=Very%20good%20professional%20programmers%20are%20ten%20times%20as%20productive%20as%20poor%20ones%2C%20at%20same%20training%20and%20two-year%20experience%20level.&author=Fred%20Brooks" alt="Dev quote" />
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote=Really%20care%20about%20the%20tools%20you%20use%20because%20they%20are%20what%20make%20you%20your%20best.&author=Addy%20Osmani" alt="Dev quote" />
 </p>
 
 <details>
 <summary>📋 Copy quote</summary>
 
 ```text
-"Very good professional programmers are ten times as productive as poor ones, at same training and two-year experience level."
-- Fred Brooks
+"Really care about the tools you use because they are what make you your best."
+- Addy Osmani
 ```
 
 </details>
