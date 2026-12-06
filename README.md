@@ -146,15 +146,15 @@
 
 <!-- QUOTE:START -->
 <p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote=First%2C%20solve%20the%20problem.%20Then%2C%20write%20the%20code.&author=John%20Johnson" alt="Dev quote" />
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote=There%20certainly%20will%20be%20job%20disruption.%20Because%20what%27s%20going%20to%20happen%20is%20robots%20will%20be%20able%20to%20do%20everything%20better%20than%20us.&author=Elon%20Musk" alt="Dev quote" />
 </p>
 
 <details>
 <summary>📋 Copy quote</summary>
 
 ```text
-"First, solve the problem. Then, write the code."
-- John Johnson
+"There certainly will be job disruption. Because what's going to happen is robots will be able to do everything better than us."
+- Elon Musk
 ```
 
 </details>
