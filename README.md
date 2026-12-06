@@ -146,15 +146,15 @@
 
 <!-- QUOTE:START -->
 <p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote=Really%20care%20about%20the%20tools%20you%20use%20because%20they%20are%20what%20make%20you%20your%20best.&author=Addy%20Osmani" alt="Dev quote" />
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote=First%2C%20solve%20the%20problem.%20Then%2C%20write%20the%20code.&author=John%20Johnson" alt="Dev quote" />
 </p>
 
 <details>
 <summary>📋 Copy quote</summary>
 
 ```text
-"Really care about the tools you use because they are what make you your best."
-- Addy Osmani
+"First, solve the problem. Then, write the code."
+- John Johnson
 ```
 
 </details>
