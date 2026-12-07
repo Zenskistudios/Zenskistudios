@@ -146,15 +146,15 @@
 
 <!-- QUOTE:START -->
 <p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote=If%20you%20give%20someone%20a%20program%2C%20you%20will%20frustrate%20them%20for%20a%20day%3B%20if%20you%20teach%20them%20how%20to%20program%2C%20you%20will%20frustrate%20them%20for%20a%20lifetime.&author=David%20Leinweber" alt="Dev quote" />
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote=You%20can%E2%80%99t%20trust%20code%20that%20you%20did%20not%20totally%20create%20yourself.&author=Ken%20Thompson" alt="Dev quote" />
 </p>
 
 <details>
 <summary>📋 Copy quote</summary>
 
 ```text
-"If you give someone a program, you will frustrate them for a day; if you teach them how to program, you will frustrate them for a lifetime."
-- David Leinweber
+"You can’t trust code that you did not totally create yourself."
+- Ken Thompson
 ```
 
 </details>
