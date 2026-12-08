@@ -146,15 +146,15 @@
 
 <!-- QUOTE:START -->
 <p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote=You%20can%E2%80%99t%20trust%20code%20that%20you%20did%20not%20totally%20create%20yourself.&author=Ken%20Thompson" alt="Dev quote" />
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote=If%20you%20start%20removing%20things%2C%20if%20you%20get%20to%20the%20point%20where%20if%20you%20were%20to%20remove%20anything%20more%20it%20would%20not%20work%20any%20more%20%E2%80%94%20at%20this%20point%20it%20is%20beautiful.&author=Joe%20Armstrong%20%28programmer%29" alt="Dev quote" />
 </p>
 
 <details>
 <summary>📋 Copy quote</summary>
 
 ```text
-"You can’t trust code that you did not totally create yourself."
-- Ken Thompson
+"If you start removing things, if you get to the point where if you were to remove anything more it would not work any more — at this point it is beautiful."
+- Joe Armstrong (programmer)
 ```
 
 </details>
