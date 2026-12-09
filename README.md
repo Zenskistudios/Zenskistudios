@@ -146,15 +146,15 @@
 
 <!-- QUOTE:START -->
 <p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote=Code%20never%20lies%2C%20comments%20sometimes%20do.&author=Ron%20Jeffries" alt="Dev quote" />
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote=In%20man-machine%20symbiosis%2C%20it%20is%20man%20who%20must%20adjust%3A%20The%20machines%20can%27t.&author=Alan%20Perlis" alt="Dev quote" />
 </p>
 
 <details>
 <summary>📋 Copy quote</summary>
 
 ```text
-"Code never lies, comments sometimes do."
-- Ron Jeffries
+"In man-machine symbiosis, it is man who must adjust: The machines can't."
+- Alan Perlis
 ```
 
 </details>
