@@ -146,15 +146,15 @@
 
 <!-- QUOTE:START -->
 <p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote=In%20man-machine%20symbiosis%2C%20it%20is%20man%20who%20must%20adjust%3A%20The%20machines%20can%27t.&author=Alan%20Perlis" alt="Dev quote" />
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote=Programming%20increases%20goes%20as%20a%20power%20of%20program%20size.&author=Fred%20Brooks" alt="Dev quote" />
 </p>
 
 <details>
 <summary>📋 Copy quote</summary>
 
 ```text
-"In man-machine symbiosis, it is man who must adjust: The machines can't."
-- Alan Perlis
+"Programming increases goes as a power of program size."
+- Fred Brooks
 ```
 
 </details>
