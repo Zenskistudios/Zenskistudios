@@ -146,15 +146,15 @@
 
 <!-- QUOTE:START -->
 <p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote=To%20be%20successful%2C%20you%20want%20to%20surround%20yourself%20with%20very%20talented%20folks%20whose%20skills%20blend%20very%20well.%20That%E2%80%99s%20the%20secret%20of%20success.&author=John%20Warnock" alt="Dev quote" />
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote=A%20new%20idea%20comes%20suddenly%20and%20in%20a%20rather%20intuitive%20way.%20But%20intuition%20is%20nothing%20but%20the%20outcome%20of%20earlier%20intellectual%20experience.&author=Albert%20Einstein" alt="Dev quote" />
 </p>
 
 <details>
 <summary>📋 Copy quote</summary>
 
 ```text
-"To be successful, you want to surround yourself with very talented folks whose skills blend very well. That’s the secret of success."
-- John Warnock
+"A new idea comes suddenly and in a rather intuitive way. But intuition is nothing but the outcome of earlier intellectual experience."
+- Albert Einstein
 ```
 
 </details>
