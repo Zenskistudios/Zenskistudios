@@ -146,15 +146,15 @@
 
 <!-- QUOTE:START -->
 <p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote=Programming%20increases%20goes%20as%20a%20power%20of%20program%20size.&author=Fred%20Brooks" alt="Dev quote" />
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote=To%20be%20successful%2C%20you%20want%20to%20surround%20yourself%20with%20very%20talented%20folks%20whose%20skills%20blend%20very%20well.%20That%E2%80%99s%20the%20secret%20of%20success.&author=John%20Warnock" alt="Dev quote" />
 </p>
 
 <details>
 <summary>📋 Copy quote</summary>
 
 ```text
-"Programming increases goes as a power of program size."
-- Fred Brooks
+"To be successful, you want to surround yourself with very talented folks whose skills blend very well. That’s the secret of success."
+- John Warnock
 ```
 
 </details>
