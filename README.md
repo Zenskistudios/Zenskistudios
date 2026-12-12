@@ -146,15 +146,15 @@
 
 <!-- QUOTE:START -->
 <p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote=I%20am%20never%20satisfied%20until%20I%20have%20said%20as%20much%20as%20possible%20in%20a%20few%20words%2C%20and%20writing%20briefly%20takes%20far%20more%20time%20than%20writing%20at%20length.&author=Carl%20Friedrich%20Gauss" alt="Dev quote" />
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote=Simplicity%20does%20not%20precede%20complexity%2C%20but%20follows%20it.&author=Alan%20Perlis" alt="Dev quote" />
 </p>
 
 <details>
 <summary>📋 Copy quote</summary>
 
 ```text
-"I am never satisfied until I have said as much as possible in a few words, and writing briefly takes far more time than writing at length."
-- Carl Friedrich Gauss
+"Simplicity does not precede complexity, but follows it."
+- Alan Perlis
 ```
 
 </details>
