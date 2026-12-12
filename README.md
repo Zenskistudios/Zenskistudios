@@ -146,15 +146,15 @@
 
 <!-- QUOTE:START -->
 <p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote=It%20is%20hard%20to%20think%20that%20a%20%242%20billion%20company%20with%204%2C300-plus%20people%20couldn%27t%20compete%20with%20six%20people%20in%20blue%20jeans.&author=Steve%20Jobs" alt="Dev quote" />
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote=I%20am%20never%20satisfied%20until%20I%20have%20said%20as%20much%20as%20possible%20in%20a%20few%20words%2C%20and%20writing%20briefly%20takes%20far%20more%20time%20than%20writing%20at%20length.&author=Carl%20Friedrich%20Gauss" alt="Dev quote" />
 </p>
 
 <details>
 <summary>📋 Copy quote</summary>
 
 ```text
-"It is hard to think that a $2 billion company with 4,300-plus people couldn't compete with six people in blue jeans."
-- Steve Jobs
+"I am never satisfied until I have said as much as possible in a few words, and writing briefly takes far more time than writing at length."
+- Carl Friedrich Gauss
 ```
 
 </details>
