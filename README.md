@@ -146,15 +146,15 @@
 
 <!-- QUOTE:START -->
 <p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote=Simplicity%20does%20not%20precede%20complexity%2C%20but%20follows%20it.&author=Alan%20Perlis" alt="Dev quote" />
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote=A%20number%20of%20studies%20have%20shown%20testing%20not%20very%20effective%20at%20finding%20bugs.&author=Daniel%20T.%20Barry" alt="Dev quote" />
 </p>
 
 <details>
 <summary>📋 Copy quote</summary>
 
 ```text
-"Simplicity does not precede complexity, but follows it."
-- Alan Perlis
+"A number of studies have shown testing not very effective at finding bugs."
+- Daniel T. Barry
 ```
 
 </details>
