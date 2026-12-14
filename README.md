@@ -146,14 +146,14 @@
 
 <!-- QUOTE:START -->
 <p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote=A%20number%20of%20studies%20have%20shown%20testing%20not%20very%20effective%20at%20finding%20bugs.&author=Daniel%20T.%20Barry" alt="Dev quote" />
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote=Various%20studies%20indicate%20that%20the%20optimal%20team%20size%20is%20between%202%20and%205%2C%20with%203%20being%20the%20mode.%20With%20more%20than%205%20team%20members%2C%20team%20management%20begins%20to%20dominate%20the%20work.&author=Daniel%20T.%20Barry" alt="Dev quote" />
 </p>
 
 <details>
 <summary>📋 Copy quote</summary>
 
 ```text
-"A number of studies have shown testing not very effective at finding bugs."
+"Various studies indicate that the optimal team size is between 2 and 5, with 3 being the mode. With more than 5 team members, team management begins to dominate the work."
 - Daniel T. Barry
 ```
 
