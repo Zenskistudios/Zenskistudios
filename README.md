@@ -146,15 +146,15 @@
 
 <!-- QUOTE:START -->
 <p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote=First%2C%20solve%20the%20problem.%20Then%2C%20write%20the%20code.&author=John%20Johnson" alt="Dev quote" />
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote=Computer%20Science%20is%20no%20more%20about%20computers%20than%20astronomy%20is%20about%20telescopes.&author=Edsger%20W.%20Dijkstra" alt="Dev quote" />
 </p>
 
 <details>
 <summary>📋 Copy quote</summary>
 
 ```text
-"First, solve the problem. Then, write the code."
-- John Johnson
+"Computer Science is no more about computers than astronomy is about telescopes."
+- Edsger W. Dijkstra
 ```
 
 </details>
