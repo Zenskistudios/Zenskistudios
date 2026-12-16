@@ -146,15 +146,15 @@
 
 <!-- QUOTE:START -->
 <p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote=I%20have%20no%20special%20talent.%20I%20am%20only%20passionately%20curious.&author=Albert%20Einstein" alt="Dev quote" />
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote=Programming%20is%20at%20least%20as%20difficult%20as%20developing%20a%20mathematical%20theory.&author=Daniel%20T.%20Barry" alt="Dev quote" />
 </p>
 
 <details>
 <summary>📋 Copy quote</summary>
 
 ```text
-"I have no special talent. I am only passionately curious."
-- Albert Einstein
+"Programming is at least as difficult as developing a mathematical theory."
+- Daniel T. Barry
 ```
 
 </details>
