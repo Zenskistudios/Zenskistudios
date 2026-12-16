@@ -146,15 +146,15 @@
 
 <!-- QUOTE:START -->
 <p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote=Computer%20Science%20is%20no%20more%20about%20computers%20than%20astronomy%20is%20about%20telescopes.&author=Edsger%20W.%20Dijkstra" alt="Dev quote" />
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote=I%20have%20no%20special%20talent.%20I%20am%20only%20passionately%20curious.&author=Albert%20Einstein" alt="Dev quote" />
 </p>
 
 <details>
 <summary>📋 Copy quote</summary>
 
 ```text
-"Computer Science is no more about computers than astronomy is about telescopes."
-- Edsger W. Dijkstra
+"I have no special talent. I am only passionately curious."
+- Albert Einstein
 ```
 
 </details>
