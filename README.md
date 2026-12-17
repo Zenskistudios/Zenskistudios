@@ -146,15 +146,15 @@
 
 <!-- QUOTE:START -->
 <p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote=If%20you%20ever%20talk%20to%20a%20great%20programmer%2C%20you%27ll%20find%20he%20knows%20his%20tools%20like%20an%20artist%20knows%20his%20paintbrushes.&author=Bill%20Gates" alt="Dev quote" />
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote=The%20best%20thing%20software%20can%20be%20is%20easy%2C%20but%20the%20way%20to%20do%20this%20is%20to%20get%20the%20defaults%20right%2C%20not%20to%20limit%20users%27%20choices.&author=Paul%20Graham%20%28programmer%29" alt="Dev quote" />
 </p>
 
 <details>
 <summary>📋 Copy quote</summary>
 
 ```text
-"If you ever talk to a great programmer, you'll find he knows his tools like an artist knows his paintbrushes."
-- Bill Gates
+"The best thing software can be is easy, but the way to do this is to get the defaults right, not to limit users' choices."
+- Paul Graham (programmer)
 ```
 
 </details>
