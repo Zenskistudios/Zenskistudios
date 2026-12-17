@@ -146,15 +146,15 @@
 
 <!-- QUOTE:START -->
 <p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote=Once%20a%20new%20technology%20starts%20rolling%2C%20if%20you%E2%80%99re%20not%20part%20of%20the%20steamroller%2C%20you%E2%80%99re%20part%20of%20the%20road.&author=Stewart%20Brand" alt="Dev quote" />
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote=Never%20trust%20a%20computer%20you%20can%E2%80%99t%20throw%20out%20a%20window.&author=Steve%20Wozniak" alt="Dev quote" />
 </p>
 
 <details>
 <summary>📋 Copy quote</summary>
 
 ```text
-"Once a new technology starts rolling, if you’re not part of the steamroller, you’re part of the road."
-- Stewart Brand
+"Never trust a computer you can’t throw out a window."
+- Steve Wozniak
 ```
 
 </details>
