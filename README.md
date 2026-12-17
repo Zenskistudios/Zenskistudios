@@ -146,15 +146,15 @@
 
 <!-- QUOTE:START -->
 <p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote=Never%20trust%20a%20computer%20you%20can%E2%80%99t%20throw%20out%20a%20window.&author=Steve%20Wozniak" alt="Dev quote" />
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote=If%20you%20ever%20talk%20to%20a%20great%20programmer%2C%20you%27ll%20find%20he%20knows%20his%20tools%20like%20an%20artist%20knows%20his%20paintbrushes.&author=Bill%20Gates" alt="Dev quote" />
 </p>
 
 <details>
 <summary>📋 Copy quote</summary>
 
 ```text
-"Never trust a computer you can’t throw out a window."
-- Steve Wozniak
+"If you ever talk to a great programmer, you'll find he knows his tools like an artist knows his paintbrushes."
+- Bill Gates
 ```
 
 </details>
