@@ -146,14 +146,14 @@
 
 <!-- QUOTE:START -->
 <p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote=Programming%20is%20at%20least%20as%20difficult%20as%20developing%20a%20mathematical%20theory.&author=Daniel%20T.%20Barry" alt="Dev quote" />
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote=Every%20time%20you%20improve%20process%2C%20work%20becomes%20harder.&author=Daniel%20T.%20Barry" alt="Dev quote" />
 </p>
 
 <details>
 <summary>📋 Copy quote</summary>
 
 ```text
-"Programming is at least as difficult as developing a mathematical theory."
+"Every time you improve process, work becomes harder."
 - Daniel T. Barry
 ```
 
