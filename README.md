@@ -146,15 +146,15 @@
 
 <!-- QUOTE:START -->
 <p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote=The%20best%20thing%20software%20can%20be%20is%20easy%2C%20but%20the%20way%20to%20do%20this%20is%20to%20get%20the%20defaults%20right%2C%20not%20to%20limit%20users%27%20choices.&author=Paul%20Graham%20%28programmer%29" alt="Dev quote" />
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote=The%20computer%20is%20not%20just%20an%20advanced%20calculator%20or%20camera%20or%20paintbrush%3B%20rather%2C%20it%20is%20a%20device%20that%20accelerates%20and%20extends%20our%20processes%20of%20thought.&author=Danny%20Hillis" alt="Dev quote" />
 </p>
 
 <details>
 <summary>📋 Copy quote</summary>
 
 ```text
-"The best thing software can be is easy, but the way to do this is to get the defaults right, not to limit users' choices."
-- Paul Graham (programmer)
+"The computer is not just an advanced calculator or camera or paintbrush; rather, it is a device that accelerates and extends our processes of thought."
+- Danny Hillis
 ```
 
 </details>
