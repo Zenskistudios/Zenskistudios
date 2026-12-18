@@ -146,15 +146,15 @@
 
 <!-- QUOTE:START -->
 <p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote=The%20computer%20is%20not%20just%20an%20advanced%20calculator%20or%20camera%20or%20paintbrush%3B%20rather%2C%20it%20is%20a%20device%20that%20accelerates%20and%20extends%20our%20processes%20of%20thought.&author=Danny%20Hillis" alt="Dev quote" />
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote=In%20handling%20resources%2C%20strive%20to%20avoid%20disaster%20rather%20than%20to%20attain%20an%20optimum.&author=Butler%20Lampson" alt="Dev quote" />
 </p>
 
 <details>
 <summary>📋 Copy quote</summary>
 
 ```text
-"The computer is not just an advanced calculator or camera or paintbrush; rather, it is a device that accelerates and extends our processes of thought."
-- Danny Hillis
+"In handling resources, strive to avoid disaster rather than to attain an optimum."
+- Butler Lampson
 ```
 
 </details>
