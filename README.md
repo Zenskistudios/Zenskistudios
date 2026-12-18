@@ -146,15 +146,15 @@
 
 <!-- QUOTE:START -->
 <p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote=In%20handling%20resources%2C%20strive%20to%20avoid%20disaster%20rather%20than%20to%20attain%20an%20optimum.&author=Butler%20Lampson" alt="Dev quote" />
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote=The%20best%20way%20to%20know%20that%20you%20have%20found%20the%20last%20bug%20is%20never%20to%20find%20the%20first%20bug.&author=Harlan%20Mills" alt="Dev quote" />
 </p>
 
 <details>
 <summary>📋 Copy quote</summary>
 
 ```text
-"In handling resources, strive to avoid disaster rather than to attain an optimum."
-- Butler Lampson
+"The best way to know that you have found the last bug is never to find the first bug."
+- Harlan Mills
 ```
 
 </details>
