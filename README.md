@@ -146,15 +146,15 @@
 
 <!-- QUOTE:START -->
 <p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote=The%20best%20way%20to%20know%20that%20you%20have%20found%20the%20last%20bug%20is%20never%20to%20find%20the%20first%20bug.&author=Harlan%20Mills" alt="Dev quote" />
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote=I%20think%20of%20myself%20as%20a%20writer.%20Sometimes%20I%20write%20in%20English%20and%20sometimes%20I%20write%20in%20JavaScript.&author=Douglas%20Crockford" alt="Dev quote" />
 </p>
 
 <details>
 <summary>📋 Copy quote</summary>
 
 ```text
-"The best way to know that you have found the last bug is never to find the first bug."
-- Harlan Mills
+"I think of myself as a writer. Sometimes I write in English and sometimes I write in JavaScript."
+- Douglas Crockford
 ```
 
 </details>
