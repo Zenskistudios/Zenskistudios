@@ -146,15 +146,15 @@
 
 <!-- QUOTE:START -->
 <p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote=I%E2%80%99ll%20throw%20away%20code%20as%20soon%20I%20want%20to%20add%20something%20to%20it%20and%20I%20get%20the%20feeling%20that%20what%20I%20have%20to%20do%20to%20add%20it%20is%20too%20hard.&author=Ken%20Thompson" alt="Dev quote" />
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote=Computer%20programs%20are%20the%20most%20intricate%2C%20delicately%20balanced%20and%20finely%20interwoven%20of%20all%20the%20products%20of%20human%20industry%20to%20date.&author=James%20Gleick" alt="Dev quote" />
 </p>
 
 <details>
 <summary>📋 Copy quote</summary>
 
 ```text
-"I’ll throw away code as soon I want to add something to it and I get the feeling that what I have to do to add it is too hard."
-- Ken Thompson
+"Computer programs are the most intricate, delicately balanced and finely interwoven of all the products of human industry to date."
+- James Gleick
 ```
 
 </details>
