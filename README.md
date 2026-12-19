@@ -146,15 +146,15 @@
 
 <!-- QUOTE:START -->
 <p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote=I%20think%20of%20myself%20as%20a%20writer.%20Sometimes%20I%20write%20in%20English%20and%20sometimes%20I%20write%20in%20JavaScript.&author=Douglas%20Crockford" alt="Dev quote" />
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote=I%E2%80%99ll%20throw%20away%20code%20as%20soon%20I%20want%20to%20add%20something%20to%20it%20and%20I%20get%20the%20feeling%20that%20what%20I%20have%20to%20do%20to%20add%20it%20is%20too%20hard.&author=Ken%20Thompson" alt="Dev quote" />
 </p>
 
 <details>
 <summary>📋 Copy quote</summary>
 
 ```text
-"I think of myself as a writer. Sometimes I write in English and sometimes I write in JavaScript."
-- Douglas Crockford
+"I’ll throw away code as soon I want to add something to it and I get the feeling that what I have to do to add it is too hard."
+- Ken Thompson
 ```
 
 </details>
