@@ -146,15 +146,15 @@
 
 <!-- QUOTE:START -->
 <p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote=Computer%20programs%20are%20the%20most%20intricate%2C%20delicately%20balanced%20and%20finely%20interwoven%20of%20all%20the%20products%20of%20human%20industry%20to%20date.&author=James%20Gleick" alt="Dev quote" />
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote=One%20man%27s%20constant%20is%20another%20man%27s%20variable.&author=Alan%20Perlis" alt="Dev quote" />
 </p>
 
 <details>
 <summary>📋 Copy quote</summary>
 
 ```text
-"Computer programs are the most intricate, delicately balanced and finely interwoven of all the products of human industry to date."
-- James Gleick
+"One man's constant is another man's variable."
+- Alan Perlis
 ```
 
 </details>
