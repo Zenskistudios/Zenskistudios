@@ -146,15 +146,15 @@
 
 <!-- QUOTE:START -->
 <p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote=Cleaning%20code%20does%20NOT%20take%20time.%20NOT%20cleaning%20code%20does%20take%20time.&author=Robert%20C.%20Martin" alt="Dev quote" />
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote=The%20top%205%25%20of%20programmers%20probably%20write%2099%25%20of%20the%20good%20software.&author=Paul%20Graham%20%28programmer%29" alt="Dev quote" />
 </p>
 
 <details>
 <summary>📋 Copy quote</summary>
 
 ```text
-"Cleaning code does NOT take time. NOT cleaning code does take time."
-- Robert C. Martin
+"The top 5% of programmers probably write 99% of the good software."
+- Paul Graham (programmer)
 ```
 
 </details>
