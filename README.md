@@ -146,14 +146,14 @@
 
 <!-- QUOTE:START -->
 <p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote=One%20man%27s%20constant%20is%20another%20man%27s%20variable.&author=Alan%20Perlis" alt="Dev quote" />
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote=A%20language%20that%20doesn%27t%20affect%20the%20way%20you%20think%20about%20programming%2C%20is%20not%20worth%20knowing.&author=Alan%20Perlis" alt="Dev quote" />
 </p>
 
 <details>
 <summary>📋 Copy quote</summary>
 
 ```text
-"One man's constant is another man's variable."
+"A language that doesn't affect the way you think about programming, is not worth knowing."
 - Alan Perlis
 ```
 
