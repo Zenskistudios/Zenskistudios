@@ -146,15 +146,15 @@
 
 <!-- QUOTE:START -->
 <p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote=If%20you%20think%20it%27s%20simple%2C%20then%20you%20have%20misunderstood%20the%20problem.&author=Bjarne%20Stroustrup" alt="Dev quote" />
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote=Low-level%20programming%20is%20good%20for%20the%20programmer%E2%80%99s%20soul.&author=John%20Carmack" alt="Dev quote" />
 </p>
 
 <details>
 <summary>📋 Copy quote</summary>
 
 ```text
-"If you think it's simple, then you have misunderstood the problem."
-- Bjarne Stroustrup
+"Low-level programming is good for the programmer’s soul."
+- John Carmack
 ```
 
 </details>
