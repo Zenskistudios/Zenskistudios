@@ -146,15 +146,15 @@
 
 <!-- QUOTE:START -->
 <p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote=The%20use%20of%20COBOL%20cripples%20the%20mind%3B%20its%20teaching%20should%2C%20therefore%2C%20be%20regarded%20as%20a%20criminal%20offense.&author=Edsger%20W.%20Dijkstra" alt="Dev quote" />
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote=Programming%20can%20be%20addictive.&author=Bob%20Carr" alt="Dev quote" />
 </p>
 
 <details>
 <summary>📋 Copy quote</summary>
 
 ```text
-"The use of COBOL cripples the mind; its teaching should, therefore, be regarded as a criminal offense."
-- Edsger W. Dijkstra
+"Programming can be addictive."
+- Bob Carr
 ```
 
 </details>
