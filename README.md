@@ -146,15 +146,15 @@
 
 <!-- QUOTE:START -->
 <p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote=Programming%20can%20be%20addictive.&author=Bob%20Carr" alt="Dev quote" />
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote=Code%20is%20expensive%20to%20change%2C%20but%20design%20is%20cheaper%20to%20change%2C%20and%20requirements%20are%20even%20cheaper%20to%20change.&author=Daniel%20T.%20Barry" alt="Dev quote" />
 </p>
 
 <details>
 <summary>📋 Copy quote</summary>
 
 ```text
-"Programming can be addictive."
-- Bob Carr
+"Code is expensive to change, but design is cheaper to change, and requirements are even cheaper to change."
+- Daniel T. Barry
 ```
 
 </details>
