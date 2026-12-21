@@ -146,15 +146,15 @@
 
 <!-- QUOTE:START -->
 <p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote=Code%20is%20expensive%20to%20change%2C%20but%20design%20is%20cheaper%20to%20change%2C%20and%20requirements%20are%20even%20cheaper%20to%20change.&author=Daniel%20T.%20Barry" alt="Dev quote" />
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote=The%20most%20amazing%20achievement%20of%20the%20computer%20software%20industry%20is%20its%20continuing%20cancellation%20of%20the%20steady%20and%20staggering%20gains%20made%20by%20the%20computer%20hardware%20industry.&author=Henry%20Petroski" alt="Dev quote" />
 </p>
 
 <details>
 <summary>📋 Copy quote</summary>
 
 ```text
-"Code is expensive to change, but design is cheaper to change, and requirements are even cheaper to change."
-- Daniel T. Barry
+"The most amazing achievement of the computer software industry is its continuing cancellation of the steady and staggering gains made by the computer hardware industry."
+- Henry Petroski
 ```
 
 </details>
