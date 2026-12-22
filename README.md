@@ -146,15 +146,15 @@
 
 <!-- QUOTE:START -->
 <p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote=If%20you%20ever%20talk%20to%20a%20great%20programmer%2C%20you%27ll%20find%20he%20knows%20his%20tools%20like%20an%20artist%20knows%20his%20paintbrushes.&author=Bill%20Gates" alt="Dev quote" />
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote=I%20start%20with%20drawing%20the%20data%20structures%2C%20and%20I%20spend%20a%20lot%20of%20time%20thinking%20about%20them.%20I%20also%20think%20about%20what%20the%20program%20has%20to%20go%20through%20before%20I%20start%20writing%20code.&author=Gary%20Kildall" alt="Dev quote" />
 </p>
 
 <details>
 <summary>📋 Copy quote</summary>
 
 ```text
-"If you ever talk to a great programmer, you'll find he knows his tools like an artist knows his paintbrushes."
-- Bill Gates
+"I start with drawing the data structures, and I spend a lot of time thinking about them. I also think about what the program has to go through before I start writing code."
+- Gary Kildall
 ```
 
 </details>
