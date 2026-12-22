@@ -146,15 +146,15 @@
 
 <!-- QUOTE:START -->
 <p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote=I%20start%20with%20drawing%20the%20data%20structures%2C%20and%20I%20spend%20a%20lot%20of%20time%20thinking%20about%20them.%20I%20also%20think%20about%20what%20the%20program%20has%20to%20go%20through%20before%20I%20start%20writing%20code.&author=Gary%20Kildall" alt="Dev quote" />
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote=By%20understanding%20a%20machine-oriented%20language%2C%20the%20programmer%20will%20tend%20to%20use%20a%20much%20more%20efficient%20method%3B%20it%20is%20much%20closer%20to%20reality.&author=Donald%20Knuth" alt="Dev quote" />
 </p>
 
 <details>
 <summary>📋 Copy quote</summary>
 
 ```text
-"I start with drawing the data structures, and I spend a lot of time thinking about them. I also think about what the program has to go through before I start writing code."
-- Gary Kildall
+"By understanding a machine-oriented language, the programmer will tend to use a much more efficient method; it is much closer to reality."
+- Donald Knuth
 ```
 
 </details>
