@@ -146,15 +146,15 @@
 
 <!-- QUOTE:START -->
 <p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote=The%20cleaner%20and%20nicer%20the%20program%2C%20the%20faster%20it%27s%20going%20to%20run.%20And%20if%20it%20doesn%27t%2C%20it%27ll%20be%20easy%20to%20make%20it%20fast.&author=Joshua%20Bloch" alt="Dev quote" />
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote=If%20you%20ever%20talk%20to%20a%20great%20programmer%2C%20you%27ll%20find%20he%20knows%20his%20tools%20like%20an%20artist%20knows%20his%20paintbrushes.&author=Bill%20Gates" alt="Dev quote" />
 </p>
 
 <details>
 <summary>📋 Copy quote</summary>
 
 ```text
-"The cleaner and nicer the program, the faster it's going to run. And if it doesn't, it'll be easy to make it fast."
-- Joshua Bloch
+"If you ever talk to a great programmer, you'll find he knows his tools like an artist knows his paintbrushes."
+- Bill Gates
 ```
 
 </details>
