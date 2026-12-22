@@ -146,15 +146,15 @@
 
 <!-- QUOTE:START -->
 <p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote=By%20understanding%20a%20machine-oriented%20language%2C%20the%20programmer%20will%20tend%20to%20use%20a%20much%20more%20efficient%20method%3B%20it%20is%20much%20closer%20to%20reality.&author=Donald%20Knuth" alt="Dev quote" />
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote=Computer%20programs%20are%20the%20most%20intricate%2C%20delicately%20balanced%20and%20finely%20interwoven%20of%20all%20the%20products%20of%20human%20industry%20to%20date.&author=James%20Gleick" alt="Dev quote" />
 </p>
 
 <details>
 <summary>📋 Copy quote</summary>
 
 ```text
-"By understanding a machine-oriented language, the programmer will tend to use a much more efficient method; it is much closer to reality."
-- Donald Knuth
+"Computer programs are the most intricate, delicately balanced and finely interwoven of all the products of human industry to date."
+- James Gleick
 ```
 
 </details>
