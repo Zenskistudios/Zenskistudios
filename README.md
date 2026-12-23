@@ -146,15 +146,15 @@
 
 <!-- QUOTE:START -->
 <p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote=Before%20software%20can%20be%20reusable%20it%20first%20has%20to%20be%20usable.&author=Ralph%20Johnson%20%28computer%20scientist%29" alt="Dev quote" />
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote=Software%20gets%20slower%20faster%20than%20hardware%20gets%20faster.&author=Niklaus%20Wirth" alt="Dev quote" />
 </p>
 
 <details>
 <summary>📋 Copy quote</summary>
 
 ```text
-"Before software can be reusable it first has to be usable."
-- Ralph Johnson (computer scientist)
+"Software gets slower faster than hardware gets faster."
+- Niklaus Wirth
 ```
 
 </details>
