@@ -146,15 +146,15 @@
 
 <!-- QUOTE:START -->
 <p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote=Software%20gets%20slower%20faster%20than%20hardware%20gets%20faster.&author=Niklaus%20Wirth" alt="Dev quote" />
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote=What%20I%20cannot%20build%2C%20I%20do%20not%20understand.&author=Richard%20Feynman" alt="Dev quote" />
 </p>
 
 <details>
 <summary>📋 Copy quote</summary>
 
 ```text
-"Software gets slower faster than hardware gets faster."
-- Niklaus Wirth
+"What I cannot build, I do not understand."
+- Richard Feynman
 ```
 
 </details>
