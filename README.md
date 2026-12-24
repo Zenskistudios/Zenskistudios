@@ -146,15 +146,15 @@
 
 <!-- QUOTE:START -->
 <p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote=One%20of%20my%20most%20productive%20days%20was%20throwing%20away%201%2C000%20lines%20of%20code.&author=Ken%20Thompson" alt="Dev quote" />
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote=The%20computing%20scientist%E2%80%99s%20main%20challenge%20is%20not%20to%20get%20confused%20by%20the%20complexities%20of%20his%20own%20making.&author=Edsger%20W.%20Dijkstra" alt="Dev quote" />
 </p>
 
 <details>
 <summary>📋 Copy quote</summary>
 
 ```text
-"One of my most productive days was throwing away 1,000 lines of code."
-- Ken Thompson
+"The computing scientist’s main challenge is not to get confused by the complexities of his own making."
+- Edsger W. Dijkstra
 ```
 
 </details>
