@@ -146,15 +146,15 @@
 
 <!-- QUOTE:START -->
 <p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote=The%20computing%20scientist%E2%80%99s%20main%20challenge%20is%20not%20to%20get%20confused%20by%20the%20complexities%20of%20his%20own%20making.&author=Edsger%20W.%20Dijkstra" alt="Dev quote" />
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote=Reliable%20computations%20are%20obtainable%20from%20buggy%20programs%2C%20which%20after%20all%2C%20are%20the%20only%20kind%20of%20programs%20there%20are.&author=Daniel%20T.%20Barry" alt="Dev quote" />
 </p>
 
 <details>
 <summary>📋 Copy quote</summary>
 
 ```text
-"The computing scientist’s main challenge is not to get confused by the complexities of his own making."
-- Edsger W. Dijkstra
+"Reliable computations are obtainable from buggy programs, which after all, are the only kind of programs there are."
+- Daniel T. Barry
 ```
 
 </details>
