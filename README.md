@@ -146,15 +146,15 @@
 
 <!-- QUOTE:START -->
 <p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote=Nobody%20knows%20how%20to%20build%20really%20complicated%20hardware%20systems%2C%20so%20designing%20hardware%20tends%20to%20be%20simpler.%20Software%20is%20much%20more%20complicated.&author=Butler%20Lampson" alt="Dev quote" />
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote=One%20of%20my%20most%20productive%20days%20was%20throwing%20away%201%2C000%20lines%20of%20code.&author=Ken%20Thompson" alt="Dev quote" />
 </p>
 
 <details>
 <summary>📋 Copy quote</summary>
 
 ```text
-"Nobody knows how to build really complicated hardware systems, so designing hardware tends to be simpler. Software is much more complicated."
-- Butler Lampson
+"One of my most productive days was throwing away 1,000 lines of code."
+- Ken Thompson
 ```
 
 </details>
