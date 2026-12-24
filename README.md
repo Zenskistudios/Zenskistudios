@@ -146,15 +146,15 @@
 
 <!-- QUOTE:START -->
 <p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote=What%20I%20cannot%20build%2C%20I%20do%20not%20understand.&author=Richard%20Feynman" alt="Dev quote" />
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote=Nobody%20knows%20how%20to%20build%20really%20complicated%20hardware%20systems%2C%20so%20designing%20hardware%20tends%20to%20be%20simpler.%20Software%20is%20much%20more%20complicated.&author=Butler%20Lampson" alt="Dev quote" />
 </p>
 
 <details>
 <summary>📋 Copy quote</summary>
 
 ```text
-"What I cannot build, I do not understand."
-- Richard Feynman
+"Nobody knows how to build really complicated hardware systems, so designing hardware tends to be simpler. Software is much more complicated."
+- Butler Lampson
 ```
 
 </details>
