@@ -146,15 +146,15 @@
 
 <!-- QUOTE:START -->
 <p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote=The%20real%20problem%20with%20throwaway%20code%20comes%20when%20it%20isn%27t%20thrown%20away.&author=Joseph%20Yoder%20%28computer%20scientist%29" alt="Dev quote" />
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote=People%20should%20be%20able%20to%20speak%20and%20breathe%20programs%20just%20like%20they%20talk%20now.&author=Jaron%20Lanier" alt="Dev quote" />
 </p>
 
 <details>
 <summary>📋 Copy quote</summary>
 
 ```text
-"The real problem with throwaway code comes when it isn't thrown away."
-- Joseph Yoder (computer scientist)
+"People should be able to speak and breathe programs just like they talk now."
+- Jaron Lanier
 ```
 
 </details>
