@@ -146,15 +146,15 @@
 
 <!-- QUOTE:START -->
 <p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote=Every%20now%20and%20then%20I%20feel%20a%20temptation%20to%20design%20a%20programming%20language%20but%20then%20I%20just%20lie%20down%20until%20it%20goes%20away.&author=L.%20Peter%20Deutsch" alt="Dev quote" />
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote=Controlling%20complexity%20is%20the%20essence%20of%20computer%20programming.&author=Brian%20Kernighan" alt="Dev quote" />
 </p>
 
 <details>
 <summary>📋 Copy quote</summary>
 
 ```text
-"Every now and then I feel a temptation to design a programming language but then I just lie down until it goes away."
-- L. Peter Deutsch
+"Controlling complexity is the essence of computer programming."
+- Brian Kernighan
 ```
 
 </details>
