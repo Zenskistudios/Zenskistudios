@@ -146,15 +146,15 @@
 
 <!-- QUOTE:START -->
 <p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote=Reliable%20computations%20are%20obtainable%20from%20buggy%20programs%2C%20which%20after%20all%2C%20are%20the%20only%20kind%20of%20programs%20there%20are.&author=Daniel%20T.%20Barry" alt="Dev quote" />
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote=The%20real%20problem%20with%20throwaway%20code%20comes%20when%20it%20isn%27t%20thrown%20away.&author=Joseph%20Yoder%20%28computer%20scientist%29" alt="Dev quote" />
 </p>
 
 <details>
 <summary>📋 Copy quote</summary>
 
 ```text
-"Reliable computations are obtainable from buggy programs, which after all, are the only kind of programs there are."
-- Daniel T. Barry
+"The real problem with throwaway code comes when it isn't thrown away."
+- Joseph Yoder (computer scientist)
 ```
 
 </details>
