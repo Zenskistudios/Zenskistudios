@@ -146,15 +146,15 @@
 
 <!-- QUOTE:START -->
 <p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote=The%20code%20you%20write%20makes%20you%20a%20programmer.%20The%20code%20you%20delete%20makes%20you%20a%20good%20one.%20The%20code%20you%20don%27t%20have%20to%20write%20makes%20you%20a%20great%20one.&author=Mario%20Fusco" alt="Dev quote" />
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote=A%20new%20idea%20comes%20suddenly%20and%20in%20a%20rather%20intuitive%20way.%20But%20intuition%20is%20nothing%20but%20the%20outcome%20of%20earlier%20intellectual%20experience.&author=Albert%20Einstein" alt="Dev quote" />
 </p>
 
 <details>
 <summary>📋 Copy quote</summary>
 
 ```text
-"The code you write makes you a programmer. The code you delete makes you a good one. The code you don't have to write makes you a great one."
-- Mario Fusco
+"A new idea comes suddenly and in a rather intuitive way. But intuition is nothing but the outcome of earlier intellectual experience."
+- Albert Einstein
 ```
 
 </details>
