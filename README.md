@@ -146,15 +146,15 @@
 
 <!-- QUOTE:START -->
 <p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote=So%20much%20complexity%20in%20software%20comes%20from%20trying%20to%20make%20one%20thing%20do%20two%20things.&author=Ryan%20Singer" alt="Dev quote" />
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote=The%20most%20effective%20debugging%20tool%20is%20still%20careful%20thought%2C%20coupled%20with%20judiciously%20placed%20print%20statements.&author=Brian%20Kernighan" alt="Dev quote" />
 </p>
 
 <details>
 <summary>📋 Copy quote</summary>
 
 ```text
-"So much complexity in software comes from trying to make one thing do two things."
-- Ryan Singer
+"The most effective debugging tool is still careful thought, coupled with judiciously placed print statements."
+- Brian Kernighan
 ```
 
 </details>
