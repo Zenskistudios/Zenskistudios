@@ -146,15 +146,15 @@
 
 <!-- QUOTE:START -->
 <p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote=The%20most%20effective%20debugging%20tool%20is%20still%20careful%20thought%2C%20coupled%20with%20judiciously%20placed%20print%20statements.&author=Brian%20Kernighan" alt="Dev quote" />
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote=Maintenance%20cost%20is%20strongly%20affected%20by%20the%20number%20of%20users.%20More%20users%20find%20more%20bugs.&author=Fred%20Brooks" alt="Dev quote" />
 </p>
 
 <details>
 <summary>📋 Copy quote</summary>
 
 ```text
-"The most effective debugging tool is still careful thought, coupled with judiciously placed print statements."
-- Brian Kernighan
+"Maintenance cost is strongly affected by the number of users. More users find more bugs."
+- Fred Brooks
 ```
 
 </details>
