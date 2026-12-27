@@ -146,15 +146,15 @@
 
 <!-- QUOTE:START -->
 <p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote=The%20only%20way%20to%20learn%20a%20new%20programming%20language%20is%20by%20writing%20programs%20in%20it.&author=Dennis%20Ritchie" alt="Dev quote" />
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote=Premature%20abstraction%20is%20as%20bad%20as%20premature%20optimization.&author=Luciano%20Ramalho" alt="Dev quote" />
 </p>
 
 <details>
 <summary>📋 Copy quote</summary>
 
 ```text
-"The only way to learn a new programming language is by writing programs in it."
-- Dennis Ritchie
+"Premature abstraction is as bad as premature optimization."
+- Luciano Ramalho
 ```
 
 </details>
