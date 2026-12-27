@@ -146,15 +146,15 @@
 
 <!-- QUOTE:START -->
 <p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote=Maintenance%20cost%20is%20strongly%20affected%20by%20the%20number%20of%20users.%20More%20users%20find%20more%20bugs.&author=Fred%20Brooks" alt="Dev quote" />
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote=If%20people%20do%20not%20believe%20that%20mathematics%20is%20simple%2C%20it%20is%20only%20because%20they%20do%20not%20realize%20how%20complicated%20life%20is.&author=John%20von%20Neumann" alt="Dev quote" />
 </p>
 
 <details>
 <summary>📋 Copy quote</summary>
 
 ```text
-"Maintenance cost is strongly affected by the number of users. More users find more bugs."
-- Fred Brooks
+"If people do not believe that mathematics is simple, it is only because they do not realize how complicated life is."
+- John von Neumann
 ```
 
 </details>
