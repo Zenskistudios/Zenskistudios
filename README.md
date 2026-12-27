@@ -146,15 +146,15 @@
 
 <!-- QUOTE:START -->
 <p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote=If%20people%20do%20not%20believe%20that%20mathematics%20is%20simple%2C%20it%20is%20only%20because%20they%20do%20not%20realize%20how%20complicated%20life%20is.&author=John%20von%20Neumann" alt="Dev quote" />
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote=The%20only%20way%20to%20learn%20a%20new%20programming%20language%20is%20by%20writing%20programs%20in%20it.&author=Dennis%20Ritchie" alt="Dev quote" />
 </p>
 
 <details>
 <summary>📋 Copy quote</summary>
 
 ```text
-"If people do not believe that mathematics is simple, it is only because they do not realize how complicated life is."
-- John von Neumann
+"The only way to learn a new programming language is by writing programs in it."
+- Dennis Ritchie
 ```
 
 </details>
