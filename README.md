@@ -146,15 +146,15 @@
 
 <!-- QUOTE:START -->
 <p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote=Premature%20abstraction%20is%20as%20bad%20as%20premature%20optimization.&author=Luciano%20Ramalho" alt="Dev quote" />
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote=Talk%20is%20cheap.%20Show%20me%20the%20code.&author=Linus%20Torvalds" alt="Dev quote" />
 </p>
 
 <details>
 <summary>📋 Copy quote</summary>
 
 ```text
-"Premature abstraction is as bad as premature optimization."
-- Luciano Ramalho
+"Talk is cheap. Show me the code."
+- Linus Torvalds
 ```
 
 </details>
