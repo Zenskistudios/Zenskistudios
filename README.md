@@ -146,15 +146,15 @@
 
 <!-- QUOTE:START -->
 <p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote=The%20ratio%20of%20time%20spent%20reading%20versus%20writing%20is%20well%20over%2010%20to%201.%20We%20are%20constantly%20reading%20old%20code%20as%20part%20of%20the%20effort%20to%20write%20new%20code.&author=Robert%20C.%20Martin" alt="Dev quote" />
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote=JavaScript%2C%20purely%20by%20accident%2C%20has%20become%20the%20most%20popular%20programming%20language%20in%20the%20world.&author=Douglas%20Crockford" alt="Dev quote" />
 </p>
 
 <details>
 <summary>📋 Copy quote</summary>
 
 ```text
-"The ratio of time spent reading versus writing is well over 10 to 1. We are constantly reading old code as part of the effort to write new code."
-- Robert C. Martin
+"JavaScript, purely by accident, has become the most popular programming language in the world."
+- Douglas Crockford
 ```
 
 </details>
