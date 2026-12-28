@@ -146,15 +146,15 @@
 
 <!-- QUOTE:START -->
 <p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote=Talk%20is%20cheap.%20Show%20me%20the%20code.&author=Linus%20Torvalds" alt="Dev quote" />
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote=The%20ratio%20of%20time%20spent%20reading%20versus%20writing%20is%20well%20over%2010%20to%201.%20We%20are%20constantly%20reading%20old%20code%20as%20part%20of%20the%20effort%20to%20write%20new%20code.&author=Robert%20C.%20Martin" alt="Dev quote" />
 </p>
 
 <details>
 <summary>📋 Copy quote</summary>
 
 ```text
-"Talk is cheap. Show me the code."
-- Linus Torvalds
+"The ratio of time spent reading versus writing is well over 10 to 1. We are constantly reading old code as part of the effort to write new code."
+- Robert C. Martin
 ```
 
 </details>
