@@ -146,15 +146,15 @@
 
 <!-- QUOTE:START -->
 <p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote=JavaScript%2C%20purely%20by%20accident%2C%20has%20become%20the%20most%20popular%20programming%20language%20in%20the%20world.&author=Douglas%20Crockford" alt="Dev quote" />
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote=Programming%20is%20at%20least%20as%20difficult%20as%20developing%20a%20mathematical%20theory.&author=Daniel%20T.%20Barry" alt="Dev quote" />
 </p>
 
 <details>
 <summary>📋 Copy quote</summary>
 
 ```text
-"JavaScript, purely by accident, has become the most popular programming language in the world."
-- Douglas Crockford
+"Programming is at least as difficult as developing a mathematical theory."
+- Daniel T. Barry
 ```
 
 </details>
