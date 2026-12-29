@@ -146,15 +146,15 @@
 
 <!-- QUOTE:START -->
 <p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote=Programming%20is%20at%20least%20as%20difficult%20as%20developing%20a%20mathematical%20theory.&author=Daniel%20T.%20Barry" alt="Dev quote" />
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote=Always%20code%20as%20if%20the%20guy%20who%20ends%20up%20maintaining%20your%20code%20will%20be%20a%20violent%20psychopath%20who%20knows%20where%20you%20live.&author=Rick%20Osborne" alt="Dev quote" />
 </p>
 
 <details>
 <summary>📋 Copy quote</summary>
 
 ```text
-"Programming is at least as difficult as developing a mathematical theory."
-- Daniel T. Barry
+"Always code as if the guy who ends up maintaining your code will be a violent psychopath who knows where you live."
+- Rick Osborne
 ```
 
 </details>
