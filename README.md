@@ -146,15 +146,15 @@
 
 <!-- QUOTE:START -->
 <p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote=No%20one%20in%20the%20brief%20history%20of%20computing%20has%20ever%20written%20a%20piece%20of%20perfect%20software.%20It%27s%20unlikely%20that%20you%27ll%20be%20the%20first.&author=Andy%20Hunt%20%28author%29" alt="Dev quote" />
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote=C%20is%20quirky%2C%20flawed%2C%20and%20an%20enormous%20success.&author=Dennis%20Ritchie" alt="Dev quote" />
 </p>
 
 <details>
 <summary>📋 Copy quote</summary>
 
 ```text
-"No one in the brief history of computing has ever written a piece of perfect software. It's unlikely that you'll be the first."
-- Andy Hunt (author)
+"C is quirky, flawed, and an enormous success."
+- Dennis Ritchie
 ```
 
 </details>
