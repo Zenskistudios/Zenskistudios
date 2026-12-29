@@ -146,15 +146,15 @@
 
 <!-- QUOTE:START -->
 <p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote=Always%20code%20as%20if%20the%20guy%20who%20ends%20up%20maintaining%20your%20code%20will%20be%20a%20violent%20psychopath%20who%20knows%20where%20you%20live.&author=Rick%20Osborne" alt="Dev quote" />
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote=No%20one%20in%20the%20brief%20history%20of%20computing%20has%20ever%20written%20a%20piece%20of%20perfect%20software.%20It%27s%20unlikely%20that%20you%27ll%20be%20the%20first.&author=Andy%20Hunt%20%28author%29" alt="Dev quote" />
 </p>
 
 <details>
 <summary>📋 Copy quote</summary>
 
 ```text
-"Always code as if the guy who ends up maintaining your code will be a violent psychopath who knows where you live."
-- Rick Osborne
+"No one in the brief history of computing has ever written a piece of perfect software. It's unlikely that you'll be the first."
+- Andy Hunt (author)
 ```
 
 </details>
