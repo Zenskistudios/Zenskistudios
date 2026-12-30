@@ -146,15 +146,15 @@
 
 <!-- QUOTE:START -->
 <p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote=I%20characterize%20functional%20programming%20as%20a%20radical%20and%20elegant%20attack%20on%20the%20whole%20enterprise%20of%20writing%20programs.&author=Simon%20Peyton%20Jones" alt="Dev quote" />
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote=I%20think%20of%20myself%20as%20a%20writer.%20Sometimes%20I%20write%20in%20English%20and%20sometimes%20I%20write%20in%20JavaScript.&author=Douglas%20Crockford" alt="Dev quote" />
 </p>
 
 <details>
 <summary>📋 Copy quote</summary>
 
 ```text
-"I characterize functional programming as a radical and elegant attack on the whole enterprise of writing programs."
-- Simon Peyton Jones
+"I think of myself as a writer. Sometimes I write in English and sometimes I write in JavaScript."
+- Douglas Crockford
 ```
 
 </details>
