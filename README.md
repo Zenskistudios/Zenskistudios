@@ -146,15 +146,15 @@
 
 <!-- QUOTE:START -->
 <p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote=If%20people%20do%20not%20believe%20that%20mathematics%20is%20simple%2C%20it%20is%20only%20because%20they%20do%20not%20realize%20how%20complicated%20life%20is.&author=John%20von%20Neumann" alt="Dev quote" />
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote=I%20characterize%20functional%20programming%20as%20a%20radical%20and%20elegant%20attack%20on%20the%20whole%20enterprise%20of%20writing%20programs.&author=Simon%20Peyton%20Jones" alt="Dev quote" />
 </p>
 
 <details>
 <summary>📋 Copy quote</summary>
 
 ```text
-"If people do not believe that mathematics is simple, it is only because they do not realize how complicated life is."
-- John von Neumann
+"I characterize functional programming as a radical and elegant attack on the whole enterprise of writing programs."
+- Simon Peyton Jones
 ```
 
 </details>
