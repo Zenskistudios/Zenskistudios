@@ -146,15 +146,15 @@
 
 <!-- QUOTE:START -->
 <p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote=C%20is%20quirky%2C%20flawed%2C%20and%20an%20enormous%20success.&author=Dennis%20Ritchie" alt="Dev quote" />
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote=If%20people%20do%20not%20believe%20that%20mathematics%20is%20simple%2C%20it%20is%20only%20because%20they%20do%20not%20realize%20how%20complicated%20life%20is.&author=John%20von%20Neumann" alt="Dev quote" />
 </p>
 
 <details>
 <summary>📋 Copy quote</summary>
 
 ```text
-"C is quirky, flawed, and an enormous success."
-- Dennis Ritchie
+"If people do not believe that mathematics is simple, it is only because they do not realize how complicated life is."
+- John von Neumann
 ```
 
 </details>
