@@ -146,15 +146,15 @@
 
 <!-- QUOTE:START -->
 <p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote=Deleted%20code%20is%20debugged%20code.&author=Jeff%20Sickel" alt="Dev quote" />
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote=Any%20product%20that%20needs%20a%20manual%20to%20work%20is%20broken.&author=Elon%20Musk" alt="Dev quote" />
 </p>
 
 <details>
 <summary>📋 Copy quote</summary>
 
 ```text
-"Deleted code is debugged code."
-- Jeff Sickel
+"Any product that needs a manual to work is broken."
+- Elon Musk
 ```
 
 </details>
