@@ -146,15 +146,15 @@
 
 <!-- QUOTE:START -->
 <p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote=One%20accurate%20measurement%20is%20worth%20more%20than%20a%20thousand%20expert%20opinions.&author=Grace%20Hopper" alt="Dev quote" />
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote=Deleted%20code%20is%20debugged%20code.&author=Jeff%20Sickel" alt="Dev quote" />
 </p>
 
 <details>
 <summary>📋 Copy quote</summary>
 
 ```text
-"One accurate measurement is worth more than a thousand expert opinions."
-- Grace Hopper
+"Deleted code is debugged code."
+- Jeff Sickel
 ```
 
 </details>
