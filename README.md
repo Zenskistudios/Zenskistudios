@@ -146,15 +146,15 @@
 
 <!-- QUOTE:START -->
 <p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote=It%27s%20fun%20to%20sit%20at%20a%20terminal%20and%20let%20the%20code%20flow.%20It%20sounds%20strange%2C%20but%20it%20just%20comes%20out%20my%20brain%3B%20once%20I%27m%20started%2C%20I%20don%27t%20have%20to%20think%20about%20it.&author=Gary%20Kildall" alt="Dev quote" />
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote=Very%20good%20professional%20programmers%20are%20ten%20times%20as%20productive%20as%20poor%20ones%2C%20at%20same%20training%20and%20two-year%20experience%20level.&author=Fred%20Brooks" alt="Dev quote" />
 </p>
 
 <details>
 <summary>📋 Copy quote</summary>
 
 ```text
-"It's fun to sit at a terminal and let the code flow. It sounds strange, but it just comes out my brain; once I'm started, I don't have to think about it."
-- Gary Kildall
+"Very good professional programmers are ten times as productive as poor ones, at same training and two-year experience level."
+- Fred Brooks
 ```
 
 </details>
