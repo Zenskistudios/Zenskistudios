@@ -146,15 +146,15 @@
 
 <!-- QUOTE:START -->
 <p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote=A%20new%20idea%20comes%20suddenly%20and%20in%20a%20rather%20intuitive%20way.%20But%20intuition%20is%20nothing%20but%20the%20outcome%20of%20earlier%20intellectual%20experience.&author=Albert%20Einstein" alt="Dev quote" />
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote=It%27s%20fun%20to%20sit%20at%20a%20terminal%20and%20let%20the%20code%20flow.%20It%20sounds%20strange%2C%20but%20it%20just%20comes%20out%20my%20brain%3B%20once%20I%27m%20started%2C%20I%20don%27t%20have%20to%20think%20about%20it.&author=Gary%20Kildall" alt="Dev quote" />
 </p>
 
 <details>
 <summary>📋 Copy quote</summary>
 
 ```text
-"A new idea comes suddenly and in a rather intuitive way. But intuition is nothing but the outcome of earlier intellectual experience."
-- Albert Einstein
+"It's fun to sit at a terminal and let the code flow. It sounds strange, but it just comes out my brain; once I'm started, I don't have to think about it."
+- Gary Kildall
 ```
 
 </details>
