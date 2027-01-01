@@ -146,15 +146,15 @@
 
 <!-- QUOTE:START -->
 <p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote=Very%20good%20professional%20programmers%20are%20ten%20times%20as%20productive%20as%20poor%20ones%2C%20at%20same%20training%20and%20two-year%20experience%20level.&author=Fred%20Brooks" alt="Dev quote" />
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote=If%20debugging%20is%20the%20process%20of%20removing%20software%20bugs%2C%20then%20programming%20must%20be%20the%20process%20of%20putting%20them%20in.&author=Edsger%20W.%20Dijkstra" alt="Dev quote" />
 </p>
 
 <details>
 <summary>📋 Copy quote</summary>
 
 ```text
-"Very good professional programmers are ten times as productive as poor ones, at same training and two-year experience level."
-- Fred Brooks
+"If debugging is the process of removing software bugs, then programming must be the process of putting them in."
+- Edsger W. Dijkstra
 ```
 
 </details>
