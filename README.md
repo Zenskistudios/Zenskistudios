@@ -146,15 +146,15 @@
 
 <!-- QUOTE:START -->
 <p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote=If%20debugging%20is%20the%20process%20of%20removing%20software%20bugs%2C%20then%20programming%20must%20be%20the%20process%20of%20putting%20them%20in.&author=Edsger%20W.%20Dijkstra" alt="Dev quote" />
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote=The%20class%20of%20problems%20that%20are%20computable%20by%20a%20digital%20computer%20apparently%20includes%20every%20problem%20that%20is%20computable%20by%20any%20kind%20of%20device.&author=Danny%20Hillis" alt="Dev quote" />
 </p>
 
 <details>
 <summary>📋 Copy quote</summary>
 
 ```text
-"If debugging is the process of removing software bugs, then programming must be the process of putting them in."
-- Edsger W. Dijkstra
+"The class of problems that are computable by a digital computer apparently includes every problem that is computable by any kind of device."
+- Danny Hillis
 ```
 
 </details>
