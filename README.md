@@ -146,15 +146,15 @@
 
 <!-- QUOTE:START -->
 <p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote=The%20class%20of%20problems%20that%20are%20computable%20by%20a%20digital%20computer%20apparently%20includes%20every%20problem%20that%20is%20computable%20by%20any%20kind%20of%20device.&author=Danny%20Hillis" alt="Dev quote" />
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote=We%20build%20our%20computer%20systems%20the%20way%20we%20build%20our%20cities%3A%20over%20time%2C%20without%20a%20plan%2C%20on%20top%20of%20ruins.&author=Ellen%20Ullman" alt="Dev quote" />
 </p>
 
 <details>
 <summary>📋 Copy quote</summary>
 
 ```text
-"The class of problems that are computable by a digital computer apparently includes every problem that is computable by any kind of device."
-- Danny Hillis
+"We build our computer systems the way we build our cities: over time, without a plan, on top of ruins."
+- Ellen Ullman
 ```
 
 </details>
